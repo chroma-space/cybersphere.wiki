@@ -16,8 +16,8 @@ Once the required file has been located, click the Edit this page icon (a pencil
 At the top of the file, there will be the section created by the prose.io metadata editor, which is where our fault lies.
 
 Below is an example of a broken metadata set from a page that requires an image, and not a video, png or panorama.
-`
----
+
+`---
 categories: projects
 layout: post
 published: true
@@ -41,5 +41,4 @@ panorama: ""
 "splash-description": ""
 "index-image": ""
 "banner-align": top
----
-`
+---`
