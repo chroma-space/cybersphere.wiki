@@ -17,8 +17,8 @@ At the top of the file, there will be the section created by the prose.io metada
 
 Below is an example of a broken metadata set from a page that requires an image, and not a video, png or panorama.
 
-`---
-categories: projects
+---
+categories: projects  
 layout: post
 published: true
 title: Insula
@@ -41,4 +41,4 @@ panorama: ""
 "splash-description": ""
 "index-image": ""
 "banner-align": top
----`
+---
