@@ -17,28 +17,43 @@ At the top of the file, there will be the section created by the prose.io metada
 
 Below is an example of a broken metadata set from a page that requires an image, and not a video, png or panorama.
 
----
 categories: projects  
-layout: post
-published: true
-title: Insula
-"invert-nav": false
-date: "2015-07-08"
-description: "ecology, haptic, VR"
-slug: insula
-"video-pause": false
-"play-once": false
-video_mute: false
-jpg: 016insula/insula_body
-index: 16
-thumbnail: "thumbnail-insula.jpg"
-png: ""
-video: ""
-panorama: ""
-"panorama-poster": ""
-"panorama-longitude-speed": 0.01
-"panorama-user-control": false
-"splash-description": ""
-"index-image": ""
-"banner-align": top
----
+layout: post  
+published: true  
+title: Insula  
+"invert-nav": false  
+date: "2015-07-08"  
+description: "ecology, haptic, VR"  
+slug: insula  
+"video-pause": false  
+"play-once": false  
+video_mute: false  
+jpg: 016insula/insula_body  
+index: 16  
+thumbnail: "thumbnail-insula.jpg"  
+png: ""  
+video: ""  
+panorama: ""  
+"panorama-poster": ""  
+"panorama-longitude-speed": 0.01  
+"panorama-user-control": false  
+"splash-description": ""  
+"index-image": ""  
+"banner-align": top  
+
+We can see in this list that several items have empty values, such as png: "", or video: "". Delete any line with an empty value. Also, if any of the values seem to be unnecessary for the element type, you can delete those too. video_mute: false will not be needed in a page with no video, for example.
+
+The metadata section for the above, with all video, png and panorama lines removed is reduced to:
+
+categories: projects  
+layout: post  
+published: true  
+title: Insula  
+"invert-nav": false  
+date: "2015-07-08"  
+description: "ecology, haptic, VR"  
+slug: insula  
+jpg: 016insula/insula_body  
+index: 16  
+thumbnail: "thumbnail-insula.jpg"  
+"banner-align": top  
