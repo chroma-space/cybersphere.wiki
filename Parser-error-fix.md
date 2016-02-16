@@ -57,3 +57,5 @@ jpg: 016insula/insula_body
 index: 16  
 thumbnail: "thumbnail-insula.jpg"  
 "banner-align": top  
+
+Save this change, and, after a few minutes, the now corrected page should appear in the site. If anything goes wrong, just try some different combinations of deleting lines from the file until it works! 
