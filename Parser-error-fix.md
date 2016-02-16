@@ -11,3 +11,35 @@ Any time you edit the metadata of a page, and once all of your edits are complet
 For example, if you edit a project, you will want to look at the page for the edited project in:
 https://github.com/chroma-space/cybersphere/tree/gh-pages/_posts/projects
 
+Once the required file has been located, click the Edit this page icon (a pencil) to edit the actual file. 
+
+At the top of the file, there will be the section created by the prose.io metadata editor, which is where our fault lies.
+
+Below is an example of a broken metadata set from a page that requires an image, and not a video, png or panorama.
+`
+---
+categories: projects
+layout: post
+published: true
+title: Insula
+"invert-nav": false
+date: "2015-07-08"
+description: "ecology, haptic, VR"
+slug: insula
+"video-pause": false
+"play-once": false
+video_mute: false
+jpg: 016insula/insula_body
+index: 16
+thumbnail: "thumbnail-insula.jpg"
+png: ""
+video: ""
+panorama: ""
+"panorama-poster": ""
+"panorama-longitude-speed": 0.01
+"panorama-user-control": false
+"splash-description": ""
+"index-image": ""
+"banner-align": top
+---
+`
