@@ -1,4 +1,4 @@
-# Updating the cybersphere
+# Updating chroma.space
 
 We have an ongoing issue with the Parser Error which makes updating time consuming. We've logged it as an issue here > & here's the workaround for now > https://github.com/chroma-space/cybersphere/wiki/Parser-error-fix
 Will update when a better solution is found. 
