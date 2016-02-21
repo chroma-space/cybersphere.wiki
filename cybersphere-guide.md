@@ -11,22 +11,14 @@ Will update when a better solution is found.
 
 * Recommended size of banner images:
 * Recommended size of banner videos:
+* Set orientation of banner images / videos:
+* Edit the footer: main page html 
+* Add quotes into site: assets / js / main.js
 
-To edit the type - 
+
+## Editing type
 
 Size / spacing etc.
-
-Images & videos info
-set down in a document how to set orientation and what is the ideal dimensions for video content. The videos seem less laggy - what fixed this? & there still be some wierdness … the top video on the about page was playing but now is not. Egads! >
-
-To update images with prose: This is a long winded hack and it has been raised as an issue.
-
-
-The ideal format for video files / size of images - 
-details on how to orientate this image content eg. centre or to the side
-eg. http://chroma.space/projects/insula.html is not correctly aligned - as the main image is not visible
-
-To put multiple images into a page (see About page): 
 
 To edit the footer: main page html - line of code at bottom 
 
