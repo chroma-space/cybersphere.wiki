@@ -1,16 +1,19 @@
-To create a new page :
+# How to update the website
 
-To create a new linked post :
+We have an ongoing issue with the Parser Error which makes updating time consuming. We've logged it as an issue here > & here's the workaround for now > https://github.com/chroma-space/cybersphere/wiki/Parser-error-fix
+Will update when a better solution is found. 
 
-The size of images in the banners is:
+## Create a new page
 
-prose.io is adding superfluous values to the page, which means it then tries to load in stuff that doesn't exist, can't find it, and leaves an empty box sat there that covers the content. This is not helpful and has been logged as an issue - link link.
+##  Create a new linked post
 
-Manually update - file structure of the site open in notepad++. Any blank fields delete in git hub. Save it. 
+## Basic info
+
+* Recommended size of banner images:
 
 To edit the type - 
 
-To edit the spacing of the type - 
+Size / spacing etc.
 
 Images & videos info
 set down in a document how to set orientation and what is the ideal dimensions for video content. The videos seem less laggy - what fixed this? & there still be some wierdness … the top video on the about page was playing but now is not. Egads! >
@@ -33,4 +36,3 @@ Quote are working! I've added 4 more blank ones in assets/js/main.js that you ca
 To rename a page:
 
 Posting & displaying alternative content
-
