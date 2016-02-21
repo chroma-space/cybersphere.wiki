@@ -6,6 +6,8 @@ When creating a post. In the metadata label:
 
 # Integrating Media Streams 
 
-* Medium  
-* Flickr  
-* Soundcloud
+* Medium  https://medium.com/@chroma.space
+* Flickr  https://www.flickr.com/photos/chroma-space/
+* Soundcloud https://soundcloud.com/ofspheres
+* Twitter https://twitter.com/chroma_space
+* Trello https://trello.com/chromaspace
