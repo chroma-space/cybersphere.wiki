@@ -4,7 +4,7 @@
 In the editor in prose.io for each page, there is a metadata editor. In this, you are given the option to include jpgs, videos, pngs or panoramas. What should happen is that any of these elements that you choose not to include should not be added to the final html of the page. What actually happens is that the parser adds broken paths to files with no names. So if you do not have, for example, a jpg on a page, rather than just not requesting a jpg, the parser will instead add a line looking for: http://chroma.space/assets/images/.jpg 
 
 ## How to manually fix this problem
-Despite all efforts and contact with the guys at prose.io, there seems to be little that can be done to get around this by way of an actual fix, so instead a workaround must be used for now. 
+We've tried to contact the guys at prose.io, and hopefully there will be a better solution. For now, there seems to be little that can be done to get around this by way of an actual fix, so instead a workaround must be used. 
 
 Any time you edit the metadata of a page, and once all of your edits are complete (as you only want to do this once for each time you edit things), you have to go to the Github version of the files and edit them there, and not in the prose.io editor.
 
