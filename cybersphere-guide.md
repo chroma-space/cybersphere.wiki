@@ -13,19 +13,10 @@ Will update when a better solution is found.
 * Recommended size of banner videos:
 * Set orientation of banner images / videos:
 * Edit the footer: main page html 
-* Add quotes into site: assets / js / main.js
-
+* Add quotes to site: assets / js / main.js
+* Rename a page:
+* Creating new files: https://help.github.com/articles/creating-new-files/
 
 ## Editing type
 
 Size / spacing etc.
-
-To edit the footer: main page html - line of code at bottom 
-
-To rename a page:
-
-Posting & displaying alternative content
-
-## Creating new files: 
-
-https://help.github.com/articles/creating-new-files/
